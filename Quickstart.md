@@ -80,7 +80,7 @@ let sum: fn(Int, Int) => Int = fn(a, b) => a + b;
 // Functions can take generic params, which are wrapped with []. (instead
 // of <> like you may be more familiar. This is to simplify the parser)
 
-let id = fn[T](a: T) = a;
+let id = fn[T](a: T) => a;
 
 let boolVal = id(true); // inferred as Bool
 let intVal = id(3); // inferred as Int
