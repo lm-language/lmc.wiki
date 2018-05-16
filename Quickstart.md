@@ -89,3 +89,16 @@ let intVal = id(3); // inferred as Int
 let id: [T] => fn(T) => T =
   fn(a) => a;
 ```
+
+Functions defined using `let` declarations can only be used after their
+declaration. For declaring recursive functions, you can use `fn` declarations.
+
+```rust
+fn fib(x: Int) =>
+  // since if is an expression, we can skip braces around
+  // the body
+  if (x <= 1)
+    1
+  else
+    fib(x - 1) + fib(x - 2);
+```
